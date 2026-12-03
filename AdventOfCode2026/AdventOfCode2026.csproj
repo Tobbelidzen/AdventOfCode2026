@@ -5,6 +5,8 @@
     <TargetFramework>net11.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
+    <!-- Vilken Main som körs. Byt i Visual Studio: Project > Properties > Application > Startup object -->
+    <StartupObject>AdventOfCode2026.day1.Day1_1</StartupObject>
   </PropertyGroup>
 
   <!-- Kopiera alla input-filer till bin-mappen vid build -->

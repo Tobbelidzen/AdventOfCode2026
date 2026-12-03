@@ -1,9 +1,10 @@
-namespace AdventOfCode2026.Day10;
-
-public class Part1 : ISolution
+namespace AdventOfCode2026.day10
 {
-    public object Solve(string[] lines)
+    internal class Day10_1
     {
-        return 0;
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Hello, World!");
+        }
     }
 }
