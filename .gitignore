@@ -485,3 +485,6 @@ $RECYCLE.BIN/
 
 # Vim temporary swap files
 *.swp
+
+# Advent of Code-input ska inte publiceras
+**/input/input.txt

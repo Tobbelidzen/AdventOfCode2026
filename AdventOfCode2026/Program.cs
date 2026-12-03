@@ -16,6 +16,11 @@ if (type is null || Activator.CreateInstance(type) is not ISolution solution)
 }
 
 string inputPath = Path.Combine(AppContext.BaseDirectory, $"day{day}", "input", "input.txt");
+if (!File.Exists(inputPath))
+{
+    Console.WriteLine($"Hittade ingen input. Skapa day{day}\\input\\input.txt och klistra in din puzzle input.");
+    return;
+}
 string[] lines = File.ReadAllLines(inputPath);
 
 var sw = Stopwatch.StartNew();
